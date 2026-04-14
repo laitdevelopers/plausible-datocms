@@ -1,1 +1,3 @@
-# plausible-datocms
+# Plausible Datocms
+
+Add Plausible Dashboard
