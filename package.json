@@ -1,10 +1,10 @@
 {
   "name": "datocms-plugin-plausible-datocms",
   "description": "Add Plausible Dashboard",
-  "homepage": "https://github.com/<USER>/<REPO>",
+  "homepage": "https://github.com/laitdevelopers/plausible-datocms",
   "private": false,
-  "version": "0.1.0",
-  "author": " <>",
+  "version": "0.1.1",
+  "author": "LAIT @ Morten Nørrehus",
   "type": "module",
   "keywords": [
     "datocms-plugin"

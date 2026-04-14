@@ -1,8 +1,4 @@
-import {
-  connect,
-  MainNavigationTabsCtx,
-  RenderPageCtx,
-} from "datocms-plugin-sdk";
+import { connect, RenderPageCtx } from "datocms-plugin-sdk";
 import "datocms-react-ui/styles.css";
 import ConfigScreen from "./entrypoints/ConfigScreen";
 import { render } from "./utils/render";
@@ -12,7 +8,7 @@ connect({
   renderConfigScreen(ctx) {
     return render(<ConfigScreen ctx={ctx} />);
   },
-  mainNavigationTabs(ctx: MainNavigationTabsCtx) {
+  mainNavigationTabs() {
     return [
       {
         label: "Plausible Analytics",
